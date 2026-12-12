@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #070709;
+  --color-obsidian-elevated: #0e1015;
+  --color-obsidian-panel: #151821;
+  --color-ivory: #f7f3eb;
+  --color-ivory-muted: #eae2d3;
+  --color-ivory-ink: #1a1815;
+  --color-champagne: #c9a96e;
+  --color-champagne-bright: #e5c98b;
+  --color-champagne-deep: #9f7f46;
+  --color-platinum: #d8dce3;
+  --color-platinum-muted: #8e95a2;
+
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --aurelia-obsidian: #070709;
+  --aurelia-ivory: #f7f3eb;
+  --aurelia-champagne: #c9a96e;
+  --aurelia-platinum: #d8dce3;
+}
+
+html {
+  background-color: #070709;
+  color: #f7f3eb;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #070709;
+  color: #f7f3eb;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Luxury hairlines & subtle glass surfaces */
+.luxury-border {
+  border: 1px solid rgba(201, 169, 110, 0.22);
+}
+
+.luxury-glass {
+  background: rgba(14, 16, 21, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+}
+
+.ivory-surface {
+  background-color: #f7f3eb;
+  color: #1a1815;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3e2b8 0%, #c9a96e 48%, #a68243 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(201, 169, 110, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 169, 110, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
